@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10111a"><meta name="description" content="منصة لاكتشاف وقراءة المانجا والمانهوا">
+  <title>مانجا | اكتشف عالمك</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-btn mobile-menu" id="menuToggle" aria-label="فتح القائمة">☰</button>
+      <a class="brand" href="#" data-page="home"><span class="brand-mark">漫</span><span>مانجا<span class="brand-dot">.</span></span></a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#" class="nav-link active" data-page="home">الرئيسية</a><a href="#" class="nav-link" data-page="discover">اكتشف</a><a href="#" class="nav-link" data-page="library">مكتبتي</a><a href="#" class="nav-link" data-page="popular">الأكثر شهرة</a><a href="#" class="nav-link" data-page="genres">التصنيفات</a>
+      </nav>
+      <div class="top-actions"><button class="icon-btn" id="themeToggle" title="تغيير المظهر">☼</button><button class="icon-btn" id="searchFocus" title="بحث">⌕</button><button class="avatar" id="adminOpen" title="لوحة الإدارة">م</button></div>
+    </header>
+    <main id="appMain">
+      <section class="search-strip"><div class="search-box"><span>⌕</span><input id="globalSearch" placeholder="ابحث باسم المانجا أو المؤلف أو التصنيف..." autocomplete="off"><kbd>بحث</kbd></div><div id="searchSuggestions" class="suggestions hidden"></div></section>
+      <div id="pageContent"></div>
+    </main>
+    <footer><div class="footer-brand">漫 مانجا.</div><span>منصة تجريبية لاكتشاف وقراءة المانجا والمانهوا</span><span>© 2026 Manga Platform</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" id="modalContent"></section></div>
+  <script src="app.js"></script>
+</body></html>
